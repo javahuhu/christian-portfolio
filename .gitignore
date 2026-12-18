@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local design tool installs and browser review cache
+/.agents/skills/
+/.taste-skill/
+/.impeccable/review/
